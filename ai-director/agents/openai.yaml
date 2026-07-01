@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI Director"
+  short_description: "Film director and screenwriter thinking system"
+  default_prompt: "Use $ai-director to develop a film-level short, scene, series, or visual treatment."
